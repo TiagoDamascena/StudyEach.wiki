@@ -1,1 +1,1 @@
-[[Ciclo de vida|#2]]
+[[Ciclo de vida|https://github.com/TiagoDamascena/PGP-2016/wiki#2-ciclo-de-vida]]
