@@ -1,1 +1,1 @@
-[[Ciclo de vida|#2-ciclo-de-vida]]
+[[Ciclo de vida|#2]]
