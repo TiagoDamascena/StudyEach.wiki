@@ -104,43 +104,7 @@ Os riscos identificados devem ser analisados pelo gerente de projeto de forma a 
 Os riscos devem ser monitorados no final de cada Sprint pelo gerente de projetos gerando atualização na Planilha de Monitoramento de Riscos.
  
 #8 Gerência de Configuração
-
-##8.1 Política de configuração
-
-###8.1.1 Identificação da configuração
-Deve ser seguida a seguinte convenção para nomenclatura de arquivos e artefatos na Estrutura de Diretórios do Produto.
-> STE_AAA_TextoLivre.EXT
-
-Parte da Linha	Significado  
-STE = Identifica o sistema. “STE - StudyEach”  
-AAA = Acrônimo de três letras dos vários tipos de artefatos definidos previamente na seção acrônimos deste documento.  
-TextoLivre = Texto Livre para a melhor identificação do documento.  
-EXT = Extensão do arquivo do documento.  
-
-###8.1.2 Numeração das versões
-Deve-se seguir o seguinte padrão para a numeração dos builds:  
-![Numeração de versões](https://9wjuha.bl3301.livefilestore.com/y3mnraI4orngA0HSXgeEMZGKubFrLf45WCSacLyKywM1Cvbt13a-NiS89ZUV7EodiZjQgCJzeA6oIASQXnMegAUPETnM1yz4g4cFL9ZDV9vTxcvM2fSdPuVQqorWE2blXrkcq9WkhtM7R2TDJA7Vp84SnkbM2E3KSQ9rYoLAQIBCwg?width=457&height=174&cropmode=none)
-O número inicial do build é 0.0.0. Quando cada release interno for lançado, o segundo dígito deve ser incrementado. Desse modo, o primeiro release interno é nomeado 0.1.0. Quando um build (que não constitua um release interno) for gerado, deve-se incrementar o terceiro dígito. Desse modo, o primeiro build lançado depois do primeiro release interno é nomeado 0.1.1. O segundo release interno será 0.2.0. Quando for lançado o primeiro Golden Release, deve-se incrementar o primeiro dígito e zerar os demais dígitos, o que no caso resulta na versão de número 1.0.0.
-Cada final de Sprint gera um release. Builds podem ocorrer durante o Sprint quando a finalização de uma tarefa necessitar do mesmo ou impactar em demais tarefas.
-
-###8.1.3 Numeração e identificação de branchs e commits
-Durante a execução desse projeto, todos os branchs gerados ou commits realizados devem seguir o padrão GitFlow. Uma breve descrição do padrão pode ser observada na imagem a seguir:  
-![Numeração e identificação de branchs](https://9wjjha.bl3301.livefilestore.com/y3mka-3nHqcFWRg-UMVXOrW6xaYuQqo_Edo33Gu8g3INF7DHUZnuW2O5WMYiNCwYEqut6_eIQR7oDmc9-cWfjWz4UPbDpZFWCMdfe9S5Exjtc8OPFAm5pZ2PY4lvr9daP8xzw6w_0xCK4HFoWHHAW957ugw87TVJvF8pwLBQ0MnEQ0?width=578&height=392&cropmode=none)  
-Os branchs devem ser nomeados de acordo com a tarefa que representa sua existência, seguindo o seguinte padrão:  
-(feature)/TASK-(id_da_tarefa)
-  
-feature = Identificação do padrão gitflow para tarefas.
-id_da_tarefa = Identificador único da tarefa que gerou a task.
-
-Todo commit deve identificar o branch que originou as alterações a fim de facilitar os processos de revisão. Os textos de commit devem ser identificados da seguinte forma:
-(nome_do_branch) (texto)
-
-nome_do_branch = Nome do branch relacionado ao commit.  
-texto = Texto explicativo sobre as alterações realizadas no commit.
-
-##8.2 Auditoria
-Ao final de cada Sprint deve ser feita a auditoria de configuração, visando verificar se os procedimentos e diretrizes estão sendo seguidos de forma correta e adequada, bem como se os itens de configuração e as baselines estão íntegras, corretas e consistentes. 
-A auditoria será realizada pelo Gerente de Qualidade através de um checklist com itens pré-definidos.
+Deve ser definido um Plano de Gerência de Configuração para o projeto, onde o processo da gerência de configuração deve ser descrita assim como seus padrões e uma forma de auditoria afim de garantir a integridade dos artefatos de Gerência de Configuração e o cumprimento dos padrões estabelecidos.
 
 #9 Desenvolvimento
 Deve ser definido um plano de desenvolvimento para o projeto, onde será definido o que deve ser implementado em cada Sprint através das tarefas da Sprint e o Sprint Backlog.
