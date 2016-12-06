@@ -3,7 +3,7 @@ Esse documento descreve o processo adotado pela X-Soft em seus projetos. É impo
 
 #2 Ciclo de vida
 Na figura abaixo está definido o ciclo de vida do processo adotado nesse projeto.
-![Ciclo do Processo (https://ymaqyg.dm2301.livefilestore.com/y3mE9KHWBhOqKrnIgqHgLoI0GyEJEhg3awXhtfIptXq5ObxCHdWt155yaUrOfu-CBhaLU0LIdT6lALCc4WxHQNo-GlC-AAqjwDU8gNIzuMYRL6ku62bRTLxguW3ka6HZO2BHngb3ZojJ2co1UI8QZLsQchU1QavuC9GqYBsHzaYtME?width=1430&height=393&cropmode=none).
+![Ciclo do Processo](https://ymaqyg.dm2301.livefilestore.com/y3mE9KHWBhOqKrnIgqHgLoI0GyEJEhg3awXhtfIptXq5ObxCHdWt155yaUrOfu-CBhaLU0LIdT6lALCc4WxHQNo-GlC-AAqjwDU8gNIzuMYRL6ku62bRTLxguW3ka6HZO2BHngb3ZojJ2co1UI8QZLsQchU1QavuC9GqYBsHzaYtME?width=1430&height=393&cropmode=none).
 
 
 #3 Plano de Recursos Humanos
